@@ -1,10 +1,8 @@
 export const SITE = {
-  name: "ABDULLAH",
+  name: "ASADULLAH",
   title: "Video Editor & Motion Designer",
-  email: "abdullahiftekhar20@gmail.com",
-  mailto: "mailto:abdullahiftekhar20@gmail.com",
-  email2: "abdullah.mail8821@gmail.com",
-  mailto2: "mailto:abdullah.mail8821@gmail.com",
+  email: "asadiftekhar76@gmail.com",
+  mailto: "mailto:asadiftekhar76@gmail.com",
   driveFolder:
     "https://drive.google.com/drive/folders/1STQU4LJDmdE0U2t2NDnQ3mzhDkfB1BOv",
   description:

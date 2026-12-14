@@ -1,9 +1,9 @@
-# ABDULLAH — Video Editor & Motion Designer (Portfolio)
+# ASADULLAH — Video Editor & Motion Designer (Portfolio)
 
 A cinematic, dark, single-page portfolio built with **Next.js (App Router) + React + TypeScript + Tailwind CSS v4 + Motion for React**.
-Centerpiece: **all 20 of Abdullah's Google Drive videos**, each as its own project with a thumbnail, category, hover effects and an on-demand player modal.
+Centerpiece: **all 20 of Asadullah's Google Drive videos**, each as its own project with a thumbnail, category, hover effects and an on-demand player modal.
 
-- Contact: **abdullahiftekhar20@gmail.com** / **abdullah.mail8821@gmail.com**
+- Contact: **asadiftekhar76@gmail.com**
 - Stack: Next.js 16, React 19, Tailwind 4, `motion` (import from `motion/react`), `lucide-react`, Space Grotesk + Inter via `next/font`
 - Vercel-ready (no extra config needed)
 
@@ -72,7 +72,7 @@ Server route: `POST /api/contact`. Configure in `.env.local` / Vercel env vars (
 |---|---|
 | `RESEND_API_KEY` | required to send. Without it, submitting the form returns an honest 503 error message (no fake success); the mailto buttons keep working |
 | `RESEND_FROM` | sender on a domain you verified in Resend (testing: `onboarding@resend.dev`, which Resend only delivers to the account owner's own address) |
-| `CONTACT_TO_EMAIL` | recipient, defaults to `abdullahiftekhar20@gmail.com` |
+| `CONTACT_TO_EMAIL` | recipient, defaults to `asadiftekhar76@gmail.com` |
 | `NEXT_PUBLIC_SITE_URL` | public URL for canonical / sitemap / Open Graph |
 
 Protections: client + server validation (shared `lib/validation.ts`), same-origin check, JSON-only, 20 KB body cap, honeypot field, minimum-fill-time trap, per-IP rate limit (3 / 10 min, in-memory: best-effort on serverless, add Upstash/Vercel KV for a hard limit), HTML-escaped email body, provider errors never leaked to the browser. The API key is only read server-side.
@@ -95,7 +95,7 @@ Protections: client + server validation (shared `lib/validation.ts`), same-origi
 
 Automated browser run (Playwright + headless Chromium) against the production build passed all functional checks apart from two known non-issues in the test itself (a too-tight scroll tolerance, and the expected 503 from the contact API while email is unconfigured).
 
-Verified: every nav link and hero CTA; all `mailto:` links point to abdullahiftekhar20@gmail.com; 20 cards; each card opens the correct Drive iframe + "Watch on Google Drive" link; Esc / close button / backdrop close; ← → switch videos; filter counts (Short-Form 6, Commercials 3, Cinematic 3, Gaming & Sports 2, Podcasts 1, Other 5); mobile menu (open, navigate, Esc); no horizontal overflow at 1920 / 1440 / 1024 / 768 / 390 / 320; modal fits the viewport at 1024-320; reduced-motion; API: 422 / 415 / 403 / 400 / honeypot / too-fast / 503-unconfigured / 429 rate limit.
+Verified: every nav link and hero CTA; all `mailto:` links point to asadiftekhar76@gmail.com; 20 cards; each card opens the correct Drive iframe + "Watch on Google Drive" link; Esc / close button / backdrop close; ← → switch videos; filter counts (Short-Form 6, Commercials 3, Cinematic 3, Gaming & Sports 2, Podcasts 1, Other 5); mobile menu (open, navigate, Esc); no horizontal overflow at 1920 / 1440 / 1024 / 768 / 390 / 320; modal fits the viewport at 1024-320; reduced-motion; API: 422 / 415 / 403 / 400 / honeypot / too-fast / 503-unconfigured / 429 rate limit.
 
 **Drive permissions:** all 20 file IDs return `video/mp4` to anonymous requests (sharing is "anyone with the link"), none inaccessible. **Not verified:** actual in-iframe playback. In my headless-browser run the Drive player was still on its loading spinner in the screenshots (I did not determine why; it may be the test environment or Drive's player). Please click through several videos in a normal browser, and test on mobile, before relying on embeds. Drive may throttle embeds for very large files or heavy traffic: that is why every modal has a visible Drive link.
 

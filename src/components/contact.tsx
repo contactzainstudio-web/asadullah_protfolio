@@ -144,13 +144,6 @@ export function Contact() {
                 <Mail className="size-6 shrink-0 text-accent" aria-hidden="true" />
                 {SITE.email}
               </a>
-              <a
-                href={SITE.mailto2}
-                className="group mt-4 flex items-center gap-3 break-all font-display text-[clamp(1.25rem,3.2vw,2rem)] font-bold tracking-tight text-fg underline decoration-accent decoration-2 underline-offset-8 transition-colors hover:text-accent"
-              >
-                <Mail className="size-6 shrink-0 text-accent" aria-hidden="true" />
-                {SITE.email2}
-              </a>
             </Reveal>
             <Reveal delay={0.2} className="mt-10 flex flex-wrap gap-3">
               <CtaLink href={SITE.mailto}>Hire me</CtaLink>
