@@ -109,9 +109,9 @@ export function Navbar() {
             href="#home"
             onClick={(e) => navigate(e, "home")}
             className="font-display text-xl font-bold tracking-tight"
-            aria-label="ASADULLAH — back to top"
+            aria-label="ABDULLAH — back to top"
           >
-            ASADULLAH<span className="text-accent">.</span>
+            ABDULLAH<span className="text-accent">.</span>
           </a>
 
           <ul className="hidden items-center gap-1 lg:flex">

@@ -4,7 +4,7 @@ import { validateContact } from "@/lib/validation";
 export const runtime = "nodejs";
 export const dynamic = "force-dynamic";
 
-const DEFAULT_TO = "asadiftekhar76@gmail.com";
+const DEFAULT_TO = "abdullahiftekhar20@gmail.com";
 
 /* ---- Basic in-memory rate limit (per server instance) ------------------------------------
  * 3 requests / 10 minutes per IP. On serverless platforms each instance has its own memory,
@@ -88,7 +88,7 @@ export async function POST(req: Request) {
     return json(
       {
         error:
-          "The contact form isn't activated yet. Please email asadiftekhar76@gmail.com directly.",
+          "The contact form isn't activated yet. Please email abdullahiftekhar20@gmail.com directly.",
         code: "NOT_CONFIGURED",
       },
       503,
@@ -96,7 +96,7 @@ export async function POST(req: Request) {
   }
 
   const to = process.env.CONTACT_TO_EMAIL || DEFAULT_TO;
-  const from = process.env.RESEND_FROM || "ASADULLAH Portfolio <onboarding@resend.dev>";
+  const from = process.env.RESEND_FROM || "ABDULLAH Portfolio <onboarding@resend.dev>";
 
   const text = [
     `New project inquiry`,
@@ -136,7 +136,7 @@ export async function POST(req: Request) {
       // Log details server-side only; never leak provider errors to the browser.
       console.error("[contact] Resend error", res.status, (await res.text()).slice(0, 300));
       return json(
-        { error: "Couldn't send your message right now. Please email asadiftekhar76@gmail.com directly." },
+        { error: "Couldn't send your message right now. Please email abdullahiftekhar20@gmail.com directly." },
         502,
       );
     }
@@ -144,7 +144,7 @@ export async function POST(req: Request) {
   } catch (err) {
     console.error("[contact] send failed", err instanceof Error ? err.message : err);
     return json(
-      { error: "Couldn't send your message right now. Please email asadiftekhar76@gmail.com directly." },
+      { error: "Couldn't send your message right now. Please email abdullahiftekhar20@gmail.com directly." },
       502,
     );
   }

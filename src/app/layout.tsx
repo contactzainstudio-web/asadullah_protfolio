@@ -20,8 +20,8 @@ const siteUrl = process.env.NEXT_PUBLIC_SITE_URL || "http://localhost:3000";
 export const metadata: Metadata = {
   metadataBase: new URL(siteUrl),
   title: {
-    default: "ASADULLAH — Video Editor & Motion Designer",
-    template: "%s | ASADULLAH",
+    default: "ABDULLAH — Video Editor & Motion Designer",
+    template: "%s | ABDULLAH",
   },
   description: SITE.description,
   keywords: [
@@ -31,21 +31,21 @@ export const metadata: Metadata = {
     "YouTube video editor",
     "commercial video editing",
     "podcast editing",
-    "Asadullah",
+    "Abdullah",
   ],
-  authors: [{ name: "Asadullah" }],
+  authors: [{ name: "Abdullah" }],
   alternates: { canonical: "/" },
   openGraph: {
     type: "website",
     url: "/",
-    siteName: "ASADULLAH",
-    title: "ASADULLAH — Video Editor & Motion Designer",
+    siteName: "ABDULLAH",
+    title: "ABDULLAH — Video Editor & Motion Designer",
     description: SITE.description,
     locale: "en_US",
   },
   twitter: {
     card: "summary_large_image",
-    title: "ASADULLAH — Video Editor & Motion Designer",
+    title: "ABDULLAH — Video Editor & Motion Designer",
     description: SITE.description,
   },
   robots: { index: true, follow: true },
@@ -61,7 +61,7 @@ export const viewport: Viewport = {
 const jsonLd = {
   "@context": "https://schema.org",
   "@type": "Person",
-  name: "Asadullah",
+  name: "Abdullah",
   jobTitle: "Video Editor & Motion Designer",
   email: SITE.email,
   url: siteUrl,

@@ -29,7 +29,7 @@ export function About() {
           />
           <Reveal delay={0.15} className="mt-10 max-w-2xl">
             <p className="text-xl leading-[1.6] text-fg/85 sm:text-2xl sm:leading-[1.55]">
-              I&apos;m Asadullah, a creative video editor and motion designer focused on transforming raw footage into
+              I&apos;m Abdullah, a creative video editor and motion designer focused on transforming raw footage into
               engaging visual stories. From fast-paced social media content to cinematic edits and brand videos, I
               approach every project with attention to storytelling, rhythm, detail, and visual impact.
             </p>

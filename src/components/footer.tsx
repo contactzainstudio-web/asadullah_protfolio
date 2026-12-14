@@ -20,7 +20,7 @@ export function Footer() {
         <div className="grid gap-10 md:grid-cols-12">
           <div className="md:col-span-5">
             <p className="font-display text-2xl font-bold tracking-tight">
-              ASADULLAH<span className="text-accent">.</span>
+              ABDULLAH<span className="text-accent">.</span>
             </p>
             <p className="mt-2 text-sm text-muted">{SITE.title}</p>
             <a href={SITE.mailto} className="mt-5 inline-block break-all text-sm text-fg underline decoration-accent underline-offset-4 transition-colors hover:text-accent">
@@ -71,14 +71,14 @@ export function Footer() {
         </div>
 
         <p className="mt-12 border-t border-line pt-6 text-xs text-muted">
-          &copy; {year} Asadullah. All rights reserved.
+          &copy; {year} Abdullah. All rights reserved.
         </p>
       </div>
 
       {/* subtle brand wordmark with a slow sheen */}
       <div aria-hidden="true" className="pointer-events-none mt-4 select-none overflow-hidden px-2 pb-2 text-center">
         <span className="wordmark block whitespace-nowrap font-display text-[clamp(3rem,17.5vw,17rem)] font-bold leading-[0.85] tracking-[-0.06em]">
-          ASADULLAH
+          ABDULLAH
         </span>
       </div>
     </footer>
